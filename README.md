@@ -4,6 +4,8 @@ An MCP server that detects potential risks in Solana meme tokens, helping AI age
 
 ![License](https://img.shields.io/github/license/kukapay/rug-check-mcp)
 ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)
+
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/rug-check-mcp)](https://archestra.ai/mcp-catalog/kukapay__rug-check-mcp)
 [![smithery badge](https://smithery.ai/badge/@kukapay/rug-check-mcp)](https://smithery.ai/server/@kukapay/rug-check-mcp)
 
 ## Features

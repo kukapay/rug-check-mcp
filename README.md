@@ -11,6 +11,10 @@ An MCP server that detects potential risks in Solana meme tokens, helping AI age
 - **Token Analysis Tool**: The `analysis_token` tool retrieves and processes Solana token data from the Solsniffer API.
 - **Structured Output**: Returns detailed token information including name, symbol, Snif score, market cap, price, supply, risks, and audit status.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-rug-check-mcp).
+
 ## Prerequisites
 
 - Python 3.10 or higher
